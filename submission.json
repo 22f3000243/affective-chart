@@ -1,0 +1,7 @@
+{
+  "prompt": "Macro photography style. A massive, rusted metal rack on a wall holding hundreds of paper worker punch-cards. Ninety percent of the slots are completely empty. The few remaining paper cards are physically dissolving into a cold, sterile blue digital light from the bottom up. The lighting is harsh and institutional, casting long shadows. Mood: quiet erasure, irreversible obsolescence. Color palette: rusted iron, faded beige paper, and piercing neon blue. absolutely no text, no words, no letters, no numbers, no chart elements, no graphs, no symbols anywhere in the image.",
+  "model": "DALL-E 3 via OpenAI / Banana (Gemini Imagen)",
+  "dataset_name": "OECD Automation Policy Data",
+  "dataset_url": "https://www.oecd.org/employment/automation-policy-brief-2018.pdf",
+  "insight": "Up to 14 percent of jobs across OECD countries are highly automatable, representing the potential displacement of 66 million workers."
+}
